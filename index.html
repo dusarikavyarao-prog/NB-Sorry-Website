@@ -4,96 +4,328 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sorry NB ❤️</title>
+<title>I'm Sorry, My NB ❤️</title>
 
-<link rel="stylesheet" href="style.css">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #050505, #292929, #080808);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 92%;
+    max-width: 750px;
+    margin: auto;
+    padding: 35px 15px;
+}
+
+h1 {
+    font-size: 35px;
+    margin: 25px 0;
+    text-shadow: 0 0 15px #aaa;
+}
+
+h2 {
+    margin: 25px 0 15px;
+    color: #ddd;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.9;
+    margin: 15px 0;
+    color: #eee;
+}
+
+.heart {
+    font-size: 35px;
+    animation: beat 1s infinite;
+}
+
+@keyframes beat {
+    50% { transform: scale(1.3); }
+}
+
+.photo {
+    margin: 25px auto;
+    width: 100%;
+    max-width: 430px;
+    border: 3px solid #aaa;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 0 25px #555;
+}
+
+.photo img {
+    width: 100%;
+    display: block;
+    filter: grayscale(100%);
+}
+
+.letter {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid #777;
+    border-radius: 18px;
+    padding: 25px 18px;
+    margin: 30px 0;
+    text-align: left;
+}
+
+.letter p {
+    font-size: 16px;
+}
+
+button {
+    background: #eee;
+    color: #111;
+    border: none;
+    padding: 13px 23px;
+    margin: 10px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #999;
+    transform: scale(1.05);
+}
+
+.surprise {
+    display: none;
+    margin: 25px 0;
+    padding: 20px;
+    background: #222;
+    border: 1px solid #aaa;
+    border-radius: 15px;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animals {
+    font-size: 35px;
+    margin: 25px 0;
+}
+
+.animal {
+    display: inline-block;
+    animation: bounce 1.5s infinite alternate;
+    margin: 8px;
+}
+
+@keyframes bounce {
+    to { transform: translateY(-13px); }
+}
+
+.music {
+    margin: 25px 0;
+    padding: 20px;
+    background: #222;
+    border-radius: 15px;
+}
+
+audio {
+    width: 100%;
+    margin-top: 15px;
+}
+
+footer {
+    margin: 35px 0 15px;
+    color: #bbb;
+    font-style: italic;
+}
+
+.floating {
+    position: fixed;
+    bottom: -40px;
+    font-size: 22px;
+    animation: floatUp 8s linear infinite;
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(0);
+        opacity: 0;
+    }
+    20% { opacity: 0.8; }
+    to {
+        transform: translateY(-110vh);
+        opacity: 0;
+    }
+}
+</style>
 </head>
 
 <body>
 
-<header class="hero">
-  <div class="hearts">♡ ♥ ♡ ♥ ♡</div>
-  <h1>I'm Sorry, My NB ❤️</h1>
-  <p>One little website, with a big apology.</p>
-  <a href="#letter" class="btn">Read My Heart ❤️</a>
-</header>
+<div class="container">
 
-<section id="letter" class="section">
-  <h2>My Apology Letter 💌</h2>
+<div class="heart">🖤</div>
+<h1>I'm Sorry, My NB ❤️</h1>
+<p>To my favourite person, my nana...</p>
 
-  <div class="letter">
-    <h3>My NB ❤️</h3>
+<div class="photo">
+    <img src="152021.webp" alt="Our special memory">
+</div>
 
-    <p>Sorry NB, nannu kshaminchu… leda sikshinchu, anthe kani please ila dooram pettaku. Mounamga undaku. Nee silence naaku chala baadhaga undi.</p>
+<h2>One small request, NB...</h2>
+<p>Please read this with your heart. ❤️</p>
 
-    <p>Godavalu vastuntayi, potuntayi nana. Kaani mana madhya vachina chinna godava valla mana prema dooram avvakudadhu kada? Nuvvu ela ignore chesthe godava poyyiddi? Mana problems ni maatladukoni solve cheskundham.</p>
+<div class="letter">
 
-    <p>Naa valla nee manasuki baadha kaligi unte, nijanga sorry NB. Ninnu hurt cheyyalani eppudu anukoledu.</p>
+<h2>My Apology Letter 💌</h2>
 
-    <p>Nuvvu kopamga unte nee baadha cheppu, nenu vintanu. Kaani please nannu ignore cheyyaku. Mana madhya silence kanna mana love important.</p>
+<p>
+Sorry NB, nannu kshaminchu... leda sikshinchu,
+anthe kani please ila dooram pettaku.
+Mounamga undaku. Nee silence naaku chala baadhaga undi.
+</p>
 
-    <p>Naaku nuvvu kavali NB… nee smile kavali, nee matalu kavali, nee care kavali. Happy days lo matrame kaadhu, mana bad days lo kuda okariki okaram support ga undali.</p>
+<p>
+Godavalu vastuntayi, potuntayi nana.
+Kaani mana madhya vachina chinna godava valla
+mana prema dooram avvakudadhu kada?
+Nuvvu ila ignore chesthe godava pothunda?
+Mana problems ni maatladukoni solve cheskundham.
+</p>
 
-    <p>Oka promise cheddam nana… entha pedda godava vachina, okarini okaram vadileyali ani anukokudadhu. Kopam vachina konchem time teesukundham, kaani malli okariki okaram daggaravudham.</p>
+<p>
+Naa valla nee manasu baadhapadithe
+nijanga sorry NB. Ninnu hurt cheyyalani
+eppudu anukoledu. Konnisarlu kopamlo,
+baadhalo teliyakunda maatladesthanu.
+Kaani naa intention ninnu baadha pettadam kaadu.
+</p>
 
-    <p>Sorry NB… please nannu kshaminchu. Naa cheyyi vadileyaku, naatho matladatam aapaku. Mana madhya ee godava oka chinna chapter matrame, mana love story ending kaadhu.</p>
+<p>
+Manam iddaram okariki okaram important.
+Oka godava vachindani maatladukokunda undipothe
+mana madhya distance perigipothundi.
+Please, mana madhya communication aapaku.
+Natho maatladu nana.
+</p>
 
-    <h3>I love you so much, NB 😘🫂</h3>
-    <p class="sign">Forever yours,<br>Your nana ❤️</p>
-  </div>
-</section>
+<p>
+Nenu naa mistakes ni understand cheskoni
+better ga undataniki try chesthanu.
+Nuvvu kuda nee feelings naatho share chesuko.
+Manam iddaram kalisi mana problems ni
+face cheddham.
+</p>
 
-<section class="section">
-  <h2>Our Special Memory 📸</h2>
-  <div class="photo-box">
-    <img src="152021.webp" alt="Our special couple photo">
-  </div>
-  <p>One photo, countless memories. ❤️</p>
-</section>
+<p>
+NB, ninnu chaala miss avuthunnanu.
+Nee smile, nee maatlu, nee care...
+anni gurthosthunnayi.
+Please naa meeda kopam unte cheppu,
+kaani ila mounamga dooram avvaku.
+</p>
 
-<section class="section">
-  <h2>A Song For You 🎵</h2>
-  <p>Every time I hear this song, I remember you.</p>
-  <audio controls>
-    <source src="Samayama - SenSongsMp3.Co.mp3" type="audio/mpeg">
-    Your browser does not support audio.
-  </audio>
-</section>
+<p>
+Once again, I'm really sorry, nana.
+Nannu kshaminchu. ❤️
+</p>
 
-<section class="section">
-  <h2>Will You Forgive Me, NB? 🥺</h2>
-  <div class="buttons">
-    <button onclick="forgive()">YES ❤️</button>
-    <button onclick="nope()">NO 🙈</button>
-  </div>
-  <h3 id="answer"></h3>
-</section>
+<p style="text-align:center;">
+<strong>I LOVE YOU SO MUCH, NB 😘🫂</strong>
+</p>
 
-<section class="section surprise">
-  <h2>A Little Surprise 🎁</h2>
-  <button onclick="surprise()">Open Your Surprise ❤️</button>
-  <p id="surpriseText"></p>
-</section>
+<p style="text-align:right;">
+Forever yours,<br>
+Your nana ❤️
+</p>
+
+</div>
+
+<div class="animals">
+    <span class="animal">🧸</span>
+    <span class="animal">🐻</span>
+    <span class="animal">🐶</span>
+    <span class="animal">🧸</span>
+</div>
+
+<div class="music">
+    <h2>Our Song 🎵</h2>
+    <p>Some songs remind me of us...</p>
+    <audio controls>
+        <source src="Samayama - SenSongsMp3.Co.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+</div>
+
+<h2>Will You Forgive Me, NB? 🥺</h2>
+<p>One small smile from you means so much to me.</p>
+
+<button onclick="forgive()">Yes, I Forgive You ❤️</button>
+<button onclick="notYet()">Not Yet 😒</button>
+
+<div class="surprise" id="surprise">
+    <h2>Thank You, My NB! 🥹❤️</h2>
+    <p>
+    I don't want us to be silent strangers.
+    I want us to talk, understand and choose
+    each other even after every little fight.
+    I love you, nana! 🫂
+    </p>
+</div>
+
+<div class="surprise" id="notYetMessage">
+    <h2>Okay, Nana 🥺</h2>
+    <p>
+    Take your time. I will wait.
+    But please don't stop talking to me.
+    I really want to make things right. ❤️
+    </p>
+</div>
 
 <footer>
-  Made with love, only for my NB ❤️
+    Made with love, tears and lots of sorrys... ❤️
+    <br><br>
+    For my NB, always.
 </footer>
+
+</div>
 
 <script>
 function forgive() {
-  document.getElementById("answer").innerHTML =
-    "Thank you nana! I love you so much! 🥹❤️🫂";
+    document.getElementById("surprise").style.display = "block";
+    document.getElementById("notYetMessage").style.display = "none";
 }
 
-function nope() {
-  document.getElementById("answer").innerHTML =
-    "I'll wait for your smile, NB. Please forgive your nana 🥺";
+function notYet() {
+    document.getElementById("notYetMessage").style.display = "block";
+    document.getElementById("surprise").style.display = "none";
 }
 
-function surprise() {
-  document.getElementById("surpriseText").innerHTML =
-    "You are my favourite person, my happiness and my home. I LOVE YOU NB! ❤️😘";
+const symbols = ["🖤", "🤍", "♡", "🐾"];
+
+function createFloatingHeart() {
+    const item = document.createElement("div");
+    item.className = "floating";
+    item.innerHTML = symbols[Math.floor(Math.random() * symbols.length)];
+    item.style.left = Math.random() * 100 + "vw";
+    item.style.animationDuration = (5 + Math.random() * 5) + "s";
+    document.body.appendChild(item);
+    setTimeout(() => item.remove(), 10000);
 }
+
+setInterval(createFloatingHeart, 700);
 </script>
 
 </body>
